@@ -1,6 +1,7 @@
+import { AppContent } from "./app/components/app-content";
 import "./app/styles/main.css";
 function App() {
-  return <>shadn ui</>;
+  return <AppContent />;
 }
 
 export default App;
